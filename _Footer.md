@@ -1,3 +1,5 @@
+<br />
+
 ### Join our [discord server](https://discord.gg/TMshrBeyHE) for more support!
 
 ---
